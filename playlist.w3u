@@ -1,0 +1,514 @@
+{
+    "name": " Live",
+    "author": "ใช้แล้วทิ้ง",
+    "image": "https://ballsod789.com/favicon.ico",
+    "groups": [
+        {
+            "name": "29/11/2026 | ⚽ [BALLSOD789] Premier League",
+            "image": "https://cdn.sportmonks.com/images/soccer/leagues/8/8.png",
+            "stations": [
+                {
+                    "name": "[19:00] เอฟเวอร์ตัน พบ ลิเวอร์พูล",
+                    "info": "⚽ Premier League",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/13/13.png",
+                    "url": "https://ballsod789.com/fixtures/19722090",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                },
+                {
+                    "name": "[21:05] ซันเดอร์แลนด์ พบ ท็อตแน่ม ฮ็อทสเปอร์",
+                    "info": "⚽ Premier League",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/3/3.png",
+                    "url": "https://ballsod789.com/fixtures/19722084",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                },
+                {
+                    "name": "[21:05] ฟูแล่ม พบ เอเอฟซี บอร์นมัธ",
+                    "info": "⚽ Premier League",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/11/11.png",
+                    "url": "https://ballsod789.com/fixtures/19722089",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                },
+                {
+                    "name": "[21:05] คริสตัล พาเลซ พบ ฮัลล์ ซิตี้",
+                    "info": "⚽ Premier League",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/19/51.png",
+                    "url": "https://ballsod789.com/fixtures/19722091",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                },
+                {
+                    "name": "[21:05] ไบรท์ตัน แอนด์ โฮฟ อัลเบี้ยน พบ นิวคาสเซิ่ล ยูไนเต็ด",
+                    "info": "⚽ Premier League",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/14/78.png",
+                    "url": "https://ballsod789.com/fixtures/19722092",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                },
+                {
+                    "name": "[23:30] อาร์เซนอล พบ แมนเชสเตอร์ซิตี้",
+                    "info": "⚽ Premier League",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/19/19.png",
+                    "url": "https://ballsod789.com/fixtures/19722093",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                }
+            ]
+        },
+        {
+            "name": "29/11/2026 | ⚽ [BALLSOD789] Thai Premier League",
+            "image": "https://cdn.sportmonks.com/images/soccer/leagues/8/1064.png",
+            "stations": [
+                {
+                    "name": "[18:00] สุโขทัย พบ ทรูแบงค็อก ยูไนเต็ด",
+                    "info": "⚽ Thai Premier League",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/7/5863.png",
+                    "url": "https://ballsod789.com/fixtures/19764806",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                },
+                {
+                    "name": "[18:30] อยุธยา ยูไนเต็ด พบ ระยอง",
+                    "info": "⚽ Thai Premier League",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/26/76154.png",
+                    "url": "https://ballsod789.com/fixtures/19764804",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                },
+                {
+                    "name": "[19:00] การท่าเรือ พบ พีที ประจวบ",
+                    "info": "⚽ Thai Premier League",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/21/5461.png",
+                    "url": "https://ballsod789.com/fixtures/19764807",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                }
+            ]
+        },
+        {
+            "name": "29/11/2026 | ⚽ [BALLSOD789] La Liga",
+            "image": "https://cdn.sportmonks.com/images/soccer/leagues/20/564.png",
+            "stations": [
+                {
+                    "name": "[20:00] บาเลนเซีย พบ โอซาซูน่า",
+                    "info": "⚽ La Liga",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/22/214.png",
+                    "url": "https://ballsod789.com/fixtures/19732603",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                },
+                {
+                    "name": "[22:15] Deportivo A Coruña พบ บาร์เซโลนา",
+                    "info": "⚽ La Liga",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/13/429.png",
+                    "url": "https://ballsod789.com/fixtures/19732610",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                }
+            ]
+        },
+        {
+            "name": "29/11/2026 | ⚽ [BALLSOD789] Serie A",
+            "image": "https://cdn.sportmonks.com/images/soccer/leagues/0/384.png",
+            "stations": [
+                {
+                    "name": "[18:30] อูดิเนเซ่ พบ ฟิออเรนติน่า",
+                    "info": "⚽ Serie A",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/26/346.png",
+                    "url": "https://ballsod789.com/fixtures/19713489",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                },
+                {
+                    "name": "[21:00] ซาสซูโอโล่ พบ นาโปลี",
+                    "info": "⚽ Serie A",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/26/2714.png",
+                    "url": "https://ballsod789.com/fixtures/19713491",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                }
+            ]
+        },
+        {
+            "name": "29/11/2026 | ⚽ [BALLSOD789] Championship",
+            "image": "https://cdn.sportmonks.com/images/soccer/leagues/9/9.png",
+            "stations": [
+                {
+                    "name": "[19:00] สวอนซี ซิตี้ พบ คาร์ดิฟฟ์ซิตี้",
+                    "info": "⚽ Championship",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/30/30.png",
+                    "url": "https://ballsod789.com/fixtures/19728954",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                }
+            ]
+        },
+        {
+            "name": "29/11/2026 | ⚽ [BALLSOD789] Thai League Two",
+            "image": "https://cdn.sportmonks.com/images/soccer/leagues/11/1067.png",
+            "stations": [
+                {
+                    "name": "[18:00] แพร่ ยูไนเต็ด พบ มหาสารคาม ยูไนเต็ด",
+                    "info": "⚽ Thai League Two",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/25/76153.png",
+                    "url": "https://ballsod789.com/fixtures/19875739",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                },
+                {
+                    "name": "[18:00] นครราชสีมา มาสด้า พบ อุตรดิตถ์",
+                    "info": "⚽ Thai League Two",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/27/7451.png",
+                    "url": "https://ballsod789.com/fixtures/19875778",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                },
+                {
+                    "name": "[18:30] เมืองเลย ยูไนเต็ด พบ Satun",
+                    "info": "⚽ Thai League Two",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/10/70026.png",
+                    "url": "https://ballsod789.com/fixtures/19875706",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                },
+                {
+                    "name": "[19:00] พัทยา ยูไนเต็ด พบ หนองบัว พิชญ์",
+                    "info": "⚽ Thai League Two",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/30/13086.png",
+                    "url": "https://ballsod789.com/fixtures/19875672",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                }
+            ]
+        },
+        {
+            "name": "29/11/2026 | ⚽ [BALLSOD789] Bundesliga",
+            "image": "https://cdn.sportmonks.com/images/soccer/leagues/18/82.png",
+            "stations": [
+                {
+                    "name": "[21:30] ไฟร์บวร์ก พบ อาร์บี ไลป์ซิก",
+                    "info": "⚽ Bundesliga",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/23/3543.png",
+                    "url": "https://ballsod789.com/fixtures/19735104",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                },
+                {
+                    "name": "[23:30] ฮอฟเฟนไฮม์ พบ เอาก์สบวร์ก",
+                    "info": "⚽ Bundesliga",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/6/2726.png",
+                    "url": "https://ballsod789.com/fixtures/19735105",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                }
+            ]
+        },
+        {
+            "name": "29/11/2026 | ⚽ [BALLSOD789] Ligue 1",
+            "image": "https://cdn.sportmonks.com/images/soccer/leagues/13/301.png",
+            "stations": [
+                {
+                    "name": "[21:00] โอแซร์ พบ ออแล็งปิกเดอมาร์แซย์",
+                    "info": "⚽ Ligue 1",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/2/3682.png",
+                    "url": "https://ballsod789.com/fixtures/19715537",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                },
+                {
+                    "name": "[23:15] ตูลูส พบ แรนส์",
+                    "info": "⚽ Ligue 1",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/1/289.png",
+                    "url": "https://ballsod789.com/fixtures/19715530",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                }
+            ]
+        },
+        {
+            "name": "29/11/2026 | ⚽ [BALLSOD789] Superliga",
+            "image": "https://cdn.sportmonks.com/images/soccer/leagues/26/474.png",
+            "stations": [
+                {
+                    "name": "[20:00] Otelul พบ ยูทีเอ อารัด",
+                    "info": "⚽ Superliga",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/3/803.png",
+                    "url": "https://ballsod789.com/fixtures/19729628",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                }
+            ]
+        },
+        {
+            "name": "29/11/2026 | ⚽ [BALLSOD789] Super Lig",
+            "image": "https://cdn.sportmonks.com/images/soccer/leagues/24/600.png",
+            "stations": [
+                {
+                    "name": "[23:00] เฟแนร์บาห์แช พบ บูว์ยุคเซฮีร์ เบเลดิเย่ เอร์ซูรุมสปอร์",
+                    "info": "⚽ Super Lig",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/24/88.png",
+                    "url": "https://ballsod789.com/fixtures/19746540",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                }
+            ]
+        },
+        {
+            "name": "29/11/2026 | ⚽ [BALLSOD789] K League 1",
+            "image": "https://cdn.sportmonks.com/images/soccer/leagues/10/1034.png",
+            "stations": [
+                {
+                    "name": "[จบการแข่งขัน] อุลซาน พบ ชุนบุกมอเตอร์ส",
+                    "info": "⚽ K League 1",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/15/5839.png",
+                    "url": "https://ballsod789.com/fixtures/19902378",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                }
+            ]
+        },
+        {
+            "name": "29/11/2026 | ⚽ [BALLSOD789] Premiership",
+            "image": "https://cdn.sportmonks.com/images/soccer/leagues/501.png",
+            "stations": [
+                {
+                    "name": "[22:00] ฮาร์ทส์ พบ เซลติก",
+                    "info": "⚽ Premiership",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/26/314.png",
+                    "url": "https://ballsod789.com/fixtures/19722737",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                }
+            ]
+        },
+        {
+            "name": "30/11/2026 | ⚽ [BALLSOD789] La Liga",
+            "image": "https://cdn.sportmonks.com/images/soccer/leagues/20/564.png",
+            "stations": [
+                {
+                    "name": "[00:30] เซลต้า บีโก้ พบ บิยาร์เรอัล",
+                    "info": "⚽ La Liga",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/4/36.png",
+                    "url": "https://ballsod789.com/fixtures/19732611",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                },
+                {
+                    "name": "[03:00] เรอัลโซซิเอดัด พบ เซบีย่า",
+                    "info": "⚽ La Liga",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/18/594.png",
+                    "url": "https://ballsod789.com/fixtures/19732604",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                }
+            ]
+        },
+        {
+            "name": "30/11/2026 | ⚽ [BALLSOD789] Serie A",
+            "image": "https://cdn.sportmonks.com/images/soccer/leagues/0/384.png",
+            "stations": [
+                {
+                    "name": "[00:00] โรม่า พบ มอนซ่า",
+                    "info": "⚽ Serie A",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/5/37.png",
+                    "url": "https://ballsod789.com/fixtures/19713492",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                },
+                {
+                    "name": "[02:45] โคโม่ พบ ยูเวนตูส",
+                    "info": "⚽ Serie A",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/12/268.png",
+                    "url": "https://ballsod789.com/fixtures/19713496",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                }
+            ]
+        },
+        {
+            "name": "30/11/2026 | ⚽ [BALLSOD789] Bundesliga",
+            "image": "https://cdn.sportmonks.com/images/soccer/leagues/18/82.png",
+            "stations": [
+                {
+                    "name": "[01:30] โบรุสเซียดอร์ทมุนด์ พบ เลเวอร์คูเซิน",
+                    "info": "⚽ Bundesliga",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/4/68.png",
+                    "url": "https://ballsod789.com/fixtures/19735107",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                }
+            ]
+        },
+        {
+            "name": "30/11/2026 | ⚽ [BALLSOD789] Thai League Two",
+            "image": "https://cdn.sportmonks.com/images/soccer/leagues/11/1067.png",
+            "stations": [
+                {
+                    "name": "[19:00] สงขลา พบ เอสซีจี เมืองทอง ยูไนเต็ด",
+                    "info": "⚽ Thai League Two",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/22/18454.png",
+                    "url": "https://ballsod789.com/fixtures/19875633",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                }
+            ]
+        },
+        {
+            "name": "30/11/2026 | ⚽ [BALLSOD789] Ligue 1",
+            "image": "https://cdn.sportmonks.com/images/soccer/leagues/13/301.png",
+            "stations": [
+                {
+                    "name": "[02:45] ออแล็งปิกลียอแน พบ โมนาโก",
+                    "info": "⚽ Ligue 1",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/15/79.png",
+                    "url": "https://ballsod789.com/fixtures/19715533",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                }
+            ]
+        },
+        {
+            "name": "30/11/2026 | ⚽ [BALLSOD789] Superliga",
+            "image": "https://cdn.sportmonks.com/images/soccer/leagues/26/474.png",
+            "stations": [
+                {
+                    "name": "[01:00] ราปิด บูคาเรสต์ พบ โบโตซานี่",
+                    "info": "⚽ Superliga",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/29/7773.png",
+                    "url": "https://ballsod789.com/fixtures/19729630",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                }
+            ]
+        },
+        {
+            "name": "30/11/2026 | ⚽ [BALLSOD789] Liga Portugal",
+            "image": "https://cdn.sportmonks.com/images/soccer/leagues/14/462.png",
+            "stations": [
+                {
+                    "name": "[01:00] กิล วิเซนเต้ พบ เอสโตริล",
+                    "info": "⚽ Liga Portugal",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/12/364.png",
+                    "url": "https://ballsod789.com/fixtures/19736755",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                },
+                {
+                    "name": "[03:30] ปอร์โต้ พบ สปอร์ติ้งลิสบอน",
+                    "info": "⚽ Liga Portugal",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/12/652.png",
+                    "url": "https://ballsod789.com/fixtures/19736752",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                }
+            ]
+        },
+        {
+            "name": "30/11/2026 | ⚽ [BALLSOD789] La Liga 2",
+            "image": "https://cdn.sportmonks.com/images/soccer/leagues/23/567.png",
+            "stations": [
+                {
+                    "name": "[03:00] อัลเมริอา พบ สปอร์ติ้ง กิฆอน",
+                    "info": "⚽ La Liga 2",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/10/618.png",
+                    "url": "https://ballsod789.com/fixtures/19744966",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                }
+            ]
+        },
+        {
+            "name": "01/12/2026 | ⚽ [BALLSOD789] La Liga",
+            "image": "https://cdn.sportmonks.com/images/soccer/leagues/20/564.png",
+            "stations": [
+                {
+                    "name": "[03:00] เอสปันญ่อล พบ เคตาเฟ่",
+                    "info": "⚽ La Liga",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/16/528.png",
+                    "url": "https://ballsod789.com/fixtures/19732608",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                }
+            ]
+        },
+        {
+            "name": "01/12/2026 | ⚽ [BALLSOD789] Serie A",
+            "image": "https://cdn.sportmonks.com/images/soccer/leagues/0/384.png",
+            "stations": [
+                {
+                    "name": "[00:30] ยูเอส เลชเช พบ อตาลันต้า",
+                    "info": "⚽ Serie A",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/14/7790.png",
+                    "url": "https://ballsod789.com/fixtures/19713493",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                },
+                {
+                    "name": "[02:45] กายารี่ พบ มิลาน",
+                    "info": "⚽ Serie A",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/9/585.png",
+                    "url": "https://ballsod789.com/fixtures/19713497",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                }
+            ]
+        },
+        {
+            "name": "01/12/2026 | ⚽ [BALLSOD789] Superliga",
+            "image": "https://cdn.sportmonks.com/images/soccer/leagues/26/474.png",
+            "stations": [
+                {
+                    "name": "[01:00] ยูนิเวอร์ซิตาเตีย ไครโอว่า พบ ดินาโม บูคาเรสต์",
+                    "info": "⚽ Superliga",
+                    "image": "https://cdn.sportmonks.com/images/soccer/teams/28/11676.png",
+                    "url": "https://ballsod789.com/fixtures/19729627",
+                    "referer": "https://ballsod789.com",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                    "isWeb": true
+                }
+            ]
+        }
+    ]
+}
